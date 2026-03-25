@@ -1,0 +1,10 @@
+{
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "editor.wordWrap": "on",
+  "liveServer.settings.port": 5500,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "css.validate": true,
+  "html.format.indentInnerHtml": true,
+  "emmet.includeLanguages": { "html": "html" }
+}
