@@ -1,5 +1,7 @@
 # 🖥️ Prodesk IT — Digital Agency Landing Page
 
+🌐 **Live Demo:** prodesk-it-mission1.netlify.app
+
 A professional **Level 2** landing page built with raw HTML, CSS (Flexbox + Grid), and vanilla JavaScript.
 
 ## 📁 Project Structure
@@ -18,6 +20,8 @@ prodesk-it/
 │   ├── settings.json   ← VS Code editor settings
 │   └── extensions.json ← Recommended extensions
 └── README.md
+├── screenshot.png
+├── Promps.md
 ```
 
 ## 🚀 How to Run
