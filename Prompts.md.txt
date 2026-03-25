@@ -1,0 +1,7 @@
+# AI Prompts Used
+
+1. Generate HTML structure for a digital agency landing page called Prodesk IT.
+
+2. Create responsive CSS layout using Flexbox/Grid for navbar, hero section, and services section.
+
+3. Add hover animations for buttons and service cards.

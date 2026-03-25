@@ -58,3 +58,6 @@ prodesk-it/
 - CSS `::before` pseudo-element — card top border animation
 - `clamp()` — fluid typography
 - `IntersectionObserver` API — scroll-triggered reveals
+## Project Screenshot
+
+![MISSION1](screenshot.png)
