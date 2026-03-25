@@ -1,6 +1,6 @@
 # 🖥️ Prodesk IT — Digital Agency Landing Page
 
-🌐 **Live Demo:** prodesk-it-mission1.netlify.app
+🌐 **Live Demo:** https://prodesk-it-mission1.netlify.app
 
 A professional **Level 2** landing page built with raw HTML, CSS (Flexbox + Grid), and vanilla JavaScript.
 
